@@ -350,6 +350,40 @@
             color: #c0392b;
         }
 
+        .result-check-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin: 12px auto 4px;
+            padding: 12px 28px;
+            border-radius: 999px;
+            background: linear-gradient(135deg, var(--primary-green), var(--dark-green));
+            color: #ffffff;
+            font-size: 1.12rem;
+            font-weight: 800;
+            text-decoration: none;
+            box-shadow: 0 8px 20px rgba(39, 174, 96, 0.28);
+            transition: all 0.3s ease;
+        }
+
+        .result-check-btn::after {
+            content: '➜';
+            font-size: 1rem;
+            transition: transform 0.3s ease;
+        }
+
+        .result-check-btn:hover {
+            transform: translateY(-3px);
+            background: linear-gradient(135deg, var(--dark-green), #145a32);
+            color: #ffffff;
+            box-shadow: 0 12px 28px rgba(39, 174, 96, 0.38);
+        }
+
+        .result-check-btn:hover::after {
+            transform: translateX(4px);
+        }
+
 
         .center-list-wave {
             display: inline-flex;
@@ -1207,6 +1241,18 @@
                 margin: 8px auto 6px;
             }
 
+            .result-notice-wave {
+                font-size: 1rem;
+                padding: 14px 16px;
+            }
+
+            .result-check-btn {
+                width: 100%;
+                max-width: 330px;
+                font-size: 1rem;
+                padding: 11px 18px;
+            }
+
             .km-text h2 { font-size: 2rem; }
             .section-title { font-size: 2rem; }
             
@@ -1321,8 +1367,12 @@
             </div>
 
             <div class="result-notice-wave">
-                <span>दि. 28/06/2026 रोजी झालेल्या कृषी परीक्षेला बसलेल्या सर्व कृषी मित्रांना कळविण्यात येते की, परीक्षेचा निकाल दि. 06/07/2026 रोजी अधिकृत संकेतस्थळावर प्रकाशित करण्यात येणार आहे.</span>
+                <span>दि. 28/06/2026 रोजी झालेल्या कृषी परीक्षेला बसलेल्या सर्व कृषी मित्रांना कळविण्यात येते की, परीक्षेचा निकाल दि. 06/07/2026 रोजी लागलेला आहे.<br>बुलढाणा, वाशीम, जळगाव व धुळे या ४ जिल्ह्यांचा निकाल तांत्रिक व न्यायालयीन कारणांमुळे प्रलंबित ठेवण्यात आला आहे. पुढील अपडेट लवकरच देण्यात येईल. कृपया अधिकृत सूचनांची प्रतीक्षा करावी.</span>
             </div>
+
+            <a href="https://mpkvk.com/krushi_mitra_bharati.html#district-results" class="result-check-btn" aria-label="निकाल पाहण्यासाठी येथे क्लिक करा">
+                निकाल पाहण्यासाठी येथे क्लिक करा
+            </a>
 
         </div>
     </div>
