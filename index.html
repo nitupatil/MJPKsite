@@ -274,117 +274,6 @@
             flex-wrap: wrap;
         }
 
-        /* --- Live Update Banner Styles --- */
-        .live-update-container {
-            padding: 30px 5% 0;
-            background: #f8fdfa;
-        }
-        
-        .live-update-banner {
-            display: block;
-            background: linear-gradient(135deg, #fff3f3 0%, #fdeaea 100%);
-            border: 2px solid #fadbd8;
-            border-left: 6px solid #e74c3c;
-            padding: 20px;
-            text-align: center;
-            border-radius: 12px;
-            box-shadow: 0 8px 20px rgba(231, 76, 60, 0.15);
-            text-decoration: none;
-            transition: all 0.3s ease;
-            max-width: 900px;
-            margin: 0 auto;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .live-update-banner:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 12px 25px rgba(231, 76, 60, 0.25);
-            background: linear-gradient(135deg, #fdeaea 0%, #fadbd8 100%);
-        }
-
-        .blinking-dot {
-            height: 14px;
-            width: 14px;
-            background-color: #e74c3c;
-            border-radius: 50%;
-            display: inline-block;
-            margin-right: 10px;
-            animation: blinker 1.2s cubic-bezier(0.5, 0, 1, 1) infinite alternate;
-            box-shadow: 0 0 10px #e74c3c;
-        }
-
-        @keyframes blinker {
-            0% { opacity: 1; transform: scale(1); box-shadow: 0 0 10px #e74c3c; }
-            100% { opacity: 0.3; transform: scale(1.2); box-shadow: 0 0 20px #e74c3c; }
-        }
-
-        .live-update-title {
-            font-size: 1.6rem;
-            font-weight: 700;
-            color: #c0392b;
-            margin-bottom: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            letter-spacing: 0.5px;
-        }
-
-        .live-update-desc {
-            font-size: 1.15rem;
-            color: var(--text-dark);
-            margin-bottom: 8px;
-            font-weight: 600;
-        }
-
-        .click-for-more {
-            display: inline-block;
-            font-size: 1.05rem;
-            color: #2980b9;
-            font-weight: 700;
-            text-decoration: underline;
-            transition: color 0.3s ease;
-        }
-
-        .live-update-banner:hover .click-for-more {
-            color: #c0392b;
-        }
-
-        .result-check-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            margin: 12px auto 4px;
-            padding: 12px 28px;
-            border-radius: 999px;
-            background: linear-gradient(135deg, var(--primary-green), var(--dark-green));
-            color: #ffffff;
-            font-size: 1.12rem;
-            font-weight: 800;
-            text-decoration: none;
-            box-shadow: 0 8px 20px rgba(39, 174, 96, 0.28);
-            transition: all 0.3s ease;
-        }
-
-        .result-check-btn::after {
-            content: '➜';
-            font-size: 1rem;
-            transition: transform 0.3s ease;
-        }
-
-        .result-check-btn:hover {
-            transform: translateY(-3px);
-            background: linear-gradient(135deg, var(--dark-green), #145a32);
-            color: #ffffff;
-            box-shadow: 0 12px 28px rgba(39, 174, 96, 0.38);
-        }
-
-        .result-check-btn:hover::after {
-            transform: translateX(4px);
-        }
-
-
         .center-list-wave {
             display: inline-flex;
             align-items: center;
@@ -437,46 +326,6 @@
             100% { left: 125%; }
         }
 
-        .result-notice-wave {
-            margin: 16px auto 12px;
-            max-width: 820px;
-            padding: 16px 22px;
-            border-radius: 14px;
-            background: linear-gradient(90deg, #7f0000 0%, #c0392b 25%, #ff3b30 50%, #c0392b 75%, #7f0000 100%);
-            background-size: 240% 100%;
-            color: #ffffff;
-            font-size: 1.18rem;
-            font-weight: 800;
-            line-height: 1.55;
-            text-align: center;
-            box-shadow: 0 10px 25px rgba(192, 57, 43, 0.35);
-            position: relative;
-            overflow: hidden;
-            animation: redWaveMove 2.4s linear infinite, redNoticePulse 1.7s ease-in-out infinite;
-        }
-
-        .result-notice-wave::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: -75%;
-            width: 60%;
-            height: 100%;
-            background: linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.5) 50%, transparent 100%);
-            transform: skewX(-20deg);
-            animation: redWaveShine 2s ease-in-out infinite;
-        }
-
-        .result-notice-wave span {
-            position: relative;
-            z-index: 1;
-            display: block;
-        }
-
-        @keyframes redNoticePulse {
-            0%, 100% { transform: translateY(0) scale(1); box-shadow: 0 10px 25px rgba(192, 57, 43, 0.35); }
-            50% { transform: translateY(-2px) scale(1.02); box-shadow: 0 14px 32px rgba(192, 57, 43, 0.5); }
-        }
 
         /* --- Krushi Mitra Section --- */
         .krushi-mitra {
@@ -1232,8 +1081,6 @@
             .hero-buttons { flex-direction: row; width: 100%; gap: 2vw; justify-content: flex-start; }
             .hero-buttons .btn { width: auto; padding: 1.5vw 3vw; font-size: 2.2vw; border-width: 1px; border-radius: 15px; }
             
-            .live-update-title { font-size: 1.4rem; }
-            .live-update-desc { font-size: 1rem; }
 
             .center-list-wave {
                 font-size: 1rem;
@@ -1241,17 +1088,6 @@
                 margin: 8px auto 6px;
             }
 
-            .result-notice-wave {
-                font-size: 1rem;
-                padding: 14px 16px;
-            }
-
-            .result-check-btn {
-                width: 100%;
-                max-width: 330px;
-                font-size: 1rem;
-                padding: 11px 18px;
-            }
 
             .km-text h2 { font-size: 2rem; }
             .section-title { font-size: 2rem; }
@@ -1356,26 +1192,6 @@
             </div>
         </div>
     </section>
-
-    <div class="live-update-container reveal">
-        <div class="live-update-banner" style="cursor: default;">
-            <div class="live-update-title">
-                <span class="blinking-dot"></span> Live Update / नवीन अपडेट
-            </div>
-            <div class="live-update-desc">
-                कृषी मित्र पदासाठी सूचना / परीक्षा नोटीस जाहीर करण्यात आली आहे.
-            </div>
-
-            <div class="result-notice-wave">
-                <span>दि. 28/06/2026 रोजी झालेल्या कृषी परीक्षेला बसलेल्या सर्व कृषी मित्रांना कळविण्यात येते की, परीक्षेचा निकाल दि. 06/07/2026 रोजी लागलेला आहे.<br>बुलढाणा, वाशीम, जळगाव व धुळे या ४ जिल्ह्यांचा निकाल तांत्रिक व न्यायालयीन कारणांमुळे प्रलंबित ठेवण्यात आला आहे. पुढील अपडेट लवकरच देण्यात येईल. कृपया अधिकृत सूचनांची प्रतीक्षा करावी.</span>
-            </div>
-
-            <a href="https://mpkvk.com/krushi_mitra_bharati.html#district-results" class="result-check-btn" aria-label="निकाल पाहण्यासाठी येथे क्लिक करा" title="जिल्हानिहाय निकाल विभागावर जा">
-                निकाल पाहण्यासाठी येथे क्लिक करा
-            </a>
-
-        </div>
-    </div>
 
     <section class="krushi-mitra reveal" id="krushi-mitra">
         <div class="km-text">
